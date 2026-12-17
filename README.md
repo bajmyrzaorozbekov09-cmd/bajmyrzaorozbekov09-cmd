@@ -4,10 +4,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,50:FF8C32,100:FFFFFF&height=230&section=header&text=BAIMYRZA&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FRONTEND%20DEVELOPER&descAlignY=58&descSize=20" width="100%"/>
 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=800&color=FF6B00&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Baimyrza+%F0%9F%91%8B;Frontend+Developer+%F0%9F%92%BB;Building+Modern+Web+Experiences+%F0%9F%9A%80" />
 
 <br/>
-
-<img src="https://images.unsplash.com/photo-1564415637254-92c66292cd64?w=1200&auto=format&fit=crop" width="85%" />
 
 </div>
 
@@ -73,4 +72,4 @@ const baimyrza = {
 
 **🟠 BUILDING THE FUTURE, ONE LINE AT A TIME.**
 
-</div>    измени убери болшую фото
+</div>  
